@@ -1,0 +1,9 @@
+List of acronyms:
+* **CRTM**: Community Radiative Transfer Model
+* **MiRS**: Microwave integrated Retrieval System
+* **SDR**:
+* **FMSDR**:
+* **NEDT**: Noise Equivalent Differential Temperature
+* **GFS**: Global Forecast System
+* **ATMS**: Advanced Technology Microwave Sounder
+* **AWS**: Amazon Web Services
