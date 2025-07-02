@@ -2,6 +2,8 @@ List of acronyms:
 * **CRTM**: Community Radiative Transfer Model
 * **MiRS**: Microwave integrated Retrieval System
 * **SDR**:
+* **RDR**:
+* **TDR**:
 * **FMSDR**:
 * **NEDT**: Noise Equivalent Differential Temperature
 * **GFS**: Global Forecast System
