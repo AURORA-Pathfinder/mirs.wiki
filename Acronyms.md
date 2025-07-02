@@ -6,4 +6,5 @@ List of acronyms:
 * **NEDT**: Noise Equivalent Differential Temperature
 * **GFS**: Global Forecast System
 * **ATMS**: Advanced Technology Microwave Sounder
-* **AWS**: Amazon Web Services
+* **AWS**: Amazon Web Services (as a source for ATMS data)
+* **pcf**: 
