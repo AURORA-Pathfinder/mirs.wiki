@@ -9,7 +9,7 @@ List of acronyms:
 # D
 # E
 # F
-* **FMSDR**:
+* **FMSDR**: Footprint Matched Sensor Data Record
 # G
 * **GFS**: Global Forecast System
 # H
@@ -26,11 +26,11 @@ List of acronyms:
 * **pcf**: 
 # Q
 # R
-* **RDR**:
+* **RDR**:Raw Data Record
 # S
-* **SDR**:
+* **SDR**:Sensor Data Record
 # T
-* **TDR**:
+* **TDR**:Temperature Data Record
 # U
 # V
 # W
