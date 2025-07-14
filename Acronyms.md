@@ -24,11 +24,12 @@ List of acronyms:
 * **NEDT**: Noise Equivalent Differential Temperature (of the satellite instrument)
 # O
 # P
-* **pcf**: 
+* **pcf**: Paths & Configuration File
 # Q
 # R
 * **RDR**:Raw Data Record
 # S
+* **scs**:Sequence Control Scripts
 * **SDR**:Sensor Data Record
 # T
 * **TDR**:Temperature Data Record
