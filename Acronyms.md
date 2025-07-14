@@ -8,6 +8,7 @@ List of acronyms:
 * **CRTM**: Community Radiative Transfer Model
 # D
 # E
+* **EDR**: Environmental Data Record
 # F
 * **FMSDR**: Footprint Matched Sensor Data Record
 # G
